@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=A%20Dakshin&fontSize=60&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Cloud%20%26%20DevOps%20Learner&descAlignY=58&animation=fadeIn" alt="A Dakshin banner" />
+  <img src="./banner.svg" alt="A Dakshin banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm A Dakshin</h1>
@@ -47,8 +47,9 @@
 ### 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,nodejs,react,tailwind,android&theme=dark" alt="languages and frameworks" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,nodejs,react,tailwind&theme=dark" alt="languages and frameworks" />
+  <img src="https://cdn.simpleicons.org/pandas/ffffff" alt="pandas" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/android/3DDC84" alt="android" width="48" height="48" />
 </p>
 
 **Learning now:**
@@ -75,7 +76,7 @@
 ### 📈 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dakshin-alt&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%" />
+  <img src="https://ghchart.rshah.org/36bcf7/Dakshin-alt" alt="Contribution graph" width="95%" />
 </p>
 
 ### 🧾 Profile Summary (repos, stars, commits)
@@ -89,14 +90,6 @@
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dakshin-alt&theme=tokyonight" alt="Stats" />
 </p>
 
-### 🏆 Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Dakshin-alt&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
-  </a>
-</p>
-
 <!--
 ### ⭐ Featured Projects
 Replace YOUR-REPO-1 / YOUR-REPO-2 with real repository names, then remove this comment wrapper.
@@ -106,20 +99,3 @@ Replace YOUR-REPO-1 / YOUR-REPO-2 with real repository names, then remove this c
   <a href="https://github.com/Dakshin-alt/YOUR-REPO-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Dakshin-alt&repo=YOUR-REPO-2&theme=tokyonight&hide_border=true" alt="Featured repo 2" /></a>
 </p>
 -->
-
-<!--
-### 🐍 Contribution Snake
-Enable only AFTER adding .github/workflows/snake.yml and running it once (it creates the "output" branch), then remove this comment wrapper.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dakshin-alt/Dakshin-alt/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dakshin-alt/Dakshin-alt/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Dakshin-alt/Dakshin-alt/output/github-snake.svg" />
-  </picture>
-</p>
--->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="footer" />
-</p>

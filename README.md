@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dakshin-alt/Dakshin-alt/main/banner.png" alt="A Dakshin banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Dakshin-alt/Dakshin-alt/main/banner.svg" alt="A Dakshin banner" width="100%" />
 </p>
 
 <p align="center">

@@ -1,3 +1,4 @@
+<img width="1600" height="530" alt="banner (3)" src="https://github.com/user-attachments/assets/551305c3-3abb-4e55-98cc-208efedc2ce1" />
 <p align="center"><img src="https://github.com/user-attachments/assets/89a69ebe-241b-49eb-8e1b-78627b95239d" alt="A Dakshin banner" width="100%" /></p>
 
 <p align="center">

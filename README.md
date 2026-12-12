@@ -1,4 +1,36 @@
-<!-- Banner -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1b2433"/>
+    </linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36bcf7"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <style>
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="1000" height="280" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="280" rx="16" fill="url(#grid)"/>
+  <circle cx="900" cy="30" r="110" fill="#a78bfa" opacity="0.10"/>
+  <circle cx="90" cy="260" r="90" fill="#36bcf7" opacity="0.10"/>
+
+  <rect x="150" y="40" width="700" height="200" rx="12" fill="#0d1117" fill-opacity="0.75" stroke="#30363d"/>
+  <circle cx="176" cy="62" r="6" fill="#ff5f56"/>
+  <circle cx="198" cy="62" r="6" fill="#ffbd2e"/>
+  <circle cx="220" cy="62" r="6" fill="#27c93f"/>
+
+  <text x="180" y="108" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8b949e">~ $ whoami</text>
+  <text x="180" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="url(#tg)">A Dakshin</text>
+  <text x="182" y="208" font-family="Consolas, Menlo, monospace" font-size="18" fill="#c9d1d9">B.Tech CSE  ·  Cloud &amp; DevOps learner  ·  Chennai</text>
+  <rect class="cursor" x="640" y="120" width="12" height="48" fill="#36bcf7"/>
+</svg>
 <p align="center">
   <img src="./banner.svg" alt="A Dakshin banner" width="100%" />
 </p>

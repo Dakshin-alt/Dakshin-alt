@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="530" viewBox="0 0 1600 530">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6ef"/>
+      <stop offset="0.5" stop-color="#fdf1fa"/>
+      <stop offset="1" stop-color="#f0eeff"/>
+    </linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b3df5"/>
+      <stop offset="0.55" stop-color="#b13fe0"/>
+      <stop offset="1" stop-color="#ff4f9a"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b3df5"/>
+      <stop offset="0.5" stop-color="#d24fd6"/>
+      <stop offset="1" stop-color="#ff8a5c"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4f9a"/>
+      <stop offset="1" stop-color="#ffb066"/>
+    </linearGradient>
+    <linearGradient id="w3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd2a8"/>
+      <stop offset="1" stop-color="#c9b6ff"/>
+    </linearGradient>
+    <radialGradient id="pl" cx="0.3" cy="0.28" r="0.9">
+      <stop offset="0" stop-color="#ffd9a0"/>
+      <stop offset="0.4" stop-color="#ff5fa0"/>
+      <stop offset="1" stop-color="#6b3df0"/>
+    </radialGradient>
+    <radialGradient id="pd" cx="0.3" cy="0.28" r="0.9">
+      <stop offset="0" stop-color="#8a7fa8"/>
+      <stop offset="0.5" stop-color="#3a2f5e"/>
+      <stop offset="1" stop-color="#120d2b"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#2a2450" fill-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="530" fill="url(#bg)"/>
+  <circle cx="800" cy="-120" r="240" fill="none" stroke="#2a2450" stroke-opacity="0.18" stroke-width="2"/>
+
+  <rect x="230" y="80" width="130" height="130" fill="url(#dots)"/>
+  <rect x="1250" y="70" width="130" height="104" fill="url(#dots)"/>
+  <rect x="640" y="440" width="156" height="78" fill="url(#dots)"/>
+  <rect x="1130" y="420" width="130" height="78" fill="url(#dots)"/>
+
+  <path d="M0 360 C90 330 190 390 270 450 C320 490 380 520 440 530 L0 530 Z" fill="url(#w1)"/>
+  <path d="M0 430 C110 410 200 460 290 530 L0 530 Z" fill="url(#w2)" opacity="0.92"/>
+  <path d="M0 300 C140 290 250 380 360 530" fill="none" stroke="#2a2450" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="148" cy="332" r="6" fill="#2a2450"/>
+
+  <path d="M0 0 H210 C190 40 150 70 100 70 C50 70 20 120 0 170 Z" fill="url(#w1)" opacity="0.9"/>
+  <circle cx="118" cy="104" r="38" fill="url(#pd)"/>
+  <path d="M0 210 C60 200 120 170 160 120" fill="none" stroke="#2a2450" stroke-opacity="0.25" stroke-width="2"/>
+
+  <ellipse cx="1420" cy="130" rx="190" ry="46" transform="rotate(-20 1420 130)" fill="none" stroke="#2a2450" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="1420" cy="130" r="72" fill="url(#pl)"/>
+  <path d="M1252 170 A190 46 -20 0 0 1590 94" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="3"/>
+  <circle cx="1546" cy="78" r="9" fill="#2a2450"/>
+
+  <circle cx="1500" cy="500" r="170" fill="url(#w3)" opacity="0.8"/>
+  <path d="M1280 530 C1340 380 1480 330 1600 340" fill="none" stroke="#2a2450" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="1588" cy="340" r="8" fill="#2a2450"/>
+  <path d="M1330 530 C1390 430 1480 400 1600 410" fill="none" stroke="#2a2450" stroke-opacity="0.25" stroke-width="2"/>
+
+  <path d="M1000 90 l7 21 21 7 -21 7 -7 21 -7 -21 -21 -7 21 -7z" fill="#2a2450"/>
+  <path d="M470 400 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z" fill="#ff7a59"/>
+  <path d="M1210 450 l7 20 20 7 -20 7 -7 20 -7 -20 -20 -7 20 -7z" fill="#7a4df5"/>
+  <path d="M560 70 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z" fill="#2a2450"/>
+
+  <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 285 l18 18 -18 18" stroke="#6a3df5"/>
+    <path d="M330 285 l18 18 -18 18" stroke="#b13fe0"/>
+    <path d="M360 285 l18 18 -18 18" stroke="#ff6a6a"/>
+    <path d="M1300 285 l-18 18 18 18" stroke="#6a3df5"/>
+    <path d="M1270 285 l-18 18 18 18" stroke="#b13fe0"/>
+    <path d="M1240 285 l-18 18 18 18" stroke="#ff6a6a"/>
+  </g>
+  <line x1="400" y1="303" x2="470" y2="303" stroke="#2a2450" stroke-width="2"/>
+  <circle cx="394" cy="303" r="4" fill="#2a2450"/>
+  <line x1="1130" y1="303" x2="1200" y2="303" stroke="#2a2450" stroke-width="2"/>
+  <circle cx="1206" cy="303" r="4" fill="#2a2450"/>
+
+  <text x="800" y="205" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="42" fill="#3b3560" letter-spacing="2">Hello, my name is</text>
+  <text x="800" y="330" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="118" fill="url(#tg)">A Dakshin</text>
+  <text x="800" y="392" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="30" fill="#6b6890" letter-spacing="12">Nice to meet you</text>
+</svg>

@@ -1,130 +1,69 @@
-<img width="1600" height="530" alt="banner (3)" src="https://github.com/user-attachments/assets/1c51778e-c95d-45e0-b564-e36472c0cff8" />
-<
+<p align="center">
+  <img src="art/banner.svg?v=9" width="100%" alt="Dakshin, full-stack and cloud engineer" />
+</p>
+
+
+---
+
+<h2 align="center">The Decree</h2>
+
+<img align="right" width="180" src="art/portrait.svg?v=9" alt="Dakshin, sovereign file" />
+
+I'm **Dakshin**, a B.Tech CSE student at SRM IST Ramapuram, Chennai. I build full-stack web apps and I'm working my way into cloud and DevOps.
+
+Right now I'm learning Python, Pega (CSA), Docker and AWS. I speak English, Hindi, Tamil and Malayalam, and I'm open to web and software internships.
+
+<br clear="right"/>
+
+---
+
+<h2 align="center">Conquests</h2>
 
 <p align="center">
-  <a href="https://github.com/Dakshin-alt">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=B.Tech+CSE+student+from+Chennai,+India;Exploring+software+development;Learning+Python,+Pega+(CSA)+%26+Cloud%2FDevOps;Looking+for+a+web+%2F+software+internship" alt="Typing SVG" />
-  </a>
+  <a href="https://github.com/Dakshin-alt/Supply-chain"><img src="art/project-1.svg?v=9" width="100%" alt="Supply Chain: full-stack supply chain platform with inventory, orders, shipments, role-based dashboards, live analytics and public tracking. Built with Next.js, FastAPI and MySQL." /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dakshin-alt&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Dakshin-alt?style=flat&logo=github&label=Followers" alt="Followers" />
+  <a href="https://github.com/Dakshin-alt/cineworld"><img src="art/project-2.svg?v=9" width="100%" alt="CINEWorld: one streaming-style hub for movies, web series, anime and K-dramas, with live search, favorites and watchlists. Built with React, Flask and Postgres." /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dakshin-a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/itz_dakshin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.youtube.com/@dakshincr7"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.hackerrank.com/profile/dakshin_a"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-  <a href="mailto:dakshincr582@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Dakshin-alt/CodeX-AI-Assistant-App"><img src="art/project-3.svg?v=9" width="100%" alt="CodeX: AI study assistant that turns PDFs, images, audio and notes into summaries, MCQ quizzes and complexity insights. Built with React and TypeScript." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Dakshin-alt/reddit_redefine"><img src="art/project-4.svg?v=9" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
 </p>
 
 ---
 
-## 🧠 ABOUT ME
-
-I'm a **B.Tech Computer Science student** at SRM Institute of Science and Technology, Ramapuram, Chennai, exploring software development and learning something new every day.
-
-My interests sit at the intersection of:
-
-`Full Stack Development` · `Python` · `Pega (CSA)` · `Cloud` · `DevOps`
-
-<p align="center"><b>FUNDAMENTALS → PROJECTS → CLOUD → DEVOPS</b></p>
-
-> Building small things is how I learn.
-
----
-
-## ⚡ WHAT I'M UP TO
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 Learning</h3>
-      Python, Pega (CSA) and Cloud/DevOps fundamentals.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔭 Building</h3>
-      Small web and cloud projects.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👯 Collaborating</h3>
-      Looking to team up on a small web or cloud project.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤝 Looking for help</h3>
-      Learning Cloud/DevOps.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💬 Ask me about</h3>
-      Full Stack Development.
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Fun fact</h3>
-      I speak four languages: English, Hindi, Tamil and Malayalam.
-    </td>
-  </tr>
-</table>
-
----
-
-## 💻 TECH STACK
-
-<p align="center"><sub>LANGUAGES &amp; FRAMEWORKS</sub></p>
+<h2 align="center">The Arsenal</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,nodejs,react,tailwind&theme=dark" alt="languages and frameworks" />
-  <img src="https://cdn.simpleicons.org/pandas/ffffff" alt="pandas" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/android/3DDC84" alt="android" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,react,nodejs,tailwind,vite,flask,fastapi,nextjs,mysql,postgres,git&theme=dark" alt="Python, Java, C, C++, JavaScript, React, Node.js, Tailwind, Vite, Flask, FastAPI, Next.js, MySQL, PostgreSQL, Git" />
 </p>
-
-<p align="center"><sub>LEARNING NOW</sub></p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,aws,linux,git,github,githubactions,kubernetes&theme=dark" alt="cloud and devops tools" />
+  <sub>In the forge: Pega (CSA) · Docker · AWS · Linux · Kubernetes · GitHub Actions</sub>
 </p>
 
 ---
 
-## 📊 GITHUB ACTIVITY
+<h2 align="center">Summon</h2>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/36bcf7/Dakshin-alt" alt="Contribution graph" width="95%" />
+  <a href="https://github.com/Dakshin-alt"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="45" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/dakshin-a"><img src="https://img.shields.io/badge/LinkedIn-07090A?style=for-the-badge&logo=linkedin&logoColor=10B981" height="45" alt="LinkedIn" /></a>
+  <a href="mailto:dakshincr582@gmail.com"><img src="https://img.shields.io/badge/Email-07090A?style=for-the-badge&logo=gmail&logoColor=D4AF37" height="45" alt="Email" /></a>
 </p>
 
 ---
 
-## 📈 GITHUB STATS
+<h2 align="center">Telemetry</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dakshin-alt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dakshin-alt&theme=tokyonight" alt="Profile details" />
+  <img src="https://streak-stats.demolab.com/?user=Dakshin-alt&background=07090A&border=1E293B&stroke=1E293B&ring=10B981&fire=D4AF37&currStreakNum=E8EFE9&sideNums=E8EFE9&currStreakLabel=10B981&sideLabels=94A3B8&dates=94A3B8&border_radius=6" height="150" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Dakshin-alt&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="art/colophon.svg?v=9" width="100%" alt="Code is temporary. Architecture is eternal." />
 </p>
-
----
-
-## 🤝 LET'S CONNECT
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/dakshin-a"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/itz_dakshin"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.youtube.com/@dakshincr7"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.hackerrank.com/profile/dakshin_a"><img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-  <a href="mailto:dakshincr582@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center"><i>📫 dakshincr582@gmail.com</i></p>
-
----
-
-<p align="center"><b>BUILT WITH CURIOSITY · IMPROVED THROUGH ITERATION</b></p>
-<p align="center"><sub>© 2026 A Dakshin</sub></p>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/banner.svg?v=9" width="100%" alt="Dakshin, full-stack and cloud engineer" />
+  <img src="art/banner.svg?v=11" width="100%" alt="Dakshin, full-stack and cloud engineer" />
 </p>
 
 
